@@ -1,0 +1,74 @@
+.primary-text {
+    color: var(--primary-text-color);
+}
+
+.secondary-text {
+    color: var(--secondary-text-color);
+}
+
+/* THE SIDEBAR FOOTER */
+.sidebar_footer {
+    display: grid;
+    grid-column: 1/2;
+    grid-row: 3/4;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    row-gap: 1rem;
+    margin: 1rem 1rem 1.5rem 1rem;
+}
+
+/* ADD TRANSACTION BUTTON */
+.sidebar_footer button {
+    align-content: center;
+    background-color: #7c3aed;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px gray;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: inherit;
+    font-size: 1rem;
+    justify-content: start;
+    border: none;
+    padding: 0 1rem;
+}
+
+.sidebar_footer button:active {
+    transform: translate3d(0, 1px, -10px);
+}
+
+.sidebar_footer button svg {
+    margin-right: 8px;
+}
+
+.sidebar_footer button span {
+    color: #fff;
+    font-size: 1rem;
+}
+
+/* PROFILE BUTTON */
+.sidebar_footer .profile {
+    align-content: center;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    grid-template-columns: 2.2rem 1fr;
+    justify-content: start;
+    padding: 0 1rem;
+}
+
+.sidebar_footer .profile svg {
+    color: var(--secondary-text-color);
+    margin-right: 8px;
+    place-self: center;
+}
+
+.sidebar_footer .profile span  {
+    color: #fff;
+    font-size: 1rem;
+}

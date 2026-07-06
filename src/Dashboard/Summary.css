@@ -1,0 +1,21 @@
+.summary-d {
+    display: grid;
+    column-gap: 1.5rem;
+    grid-area: summary;
+    grid-column: 1/4;
+    grid-row: 1/2;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 1rem;
+}
+
+#summary_totalbalance {
+    grid-column: 1/2;
+}
+
+#summary_spending {
+    grid-column: 2/3;
+}
+
+#summary_savings {
+    grid-column: 3/4;
+}

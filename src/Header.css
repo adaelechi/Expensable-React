@@ -1,0 +1,147 @@
+
+:root {
+    --accent-colora: #ddd6fe;
+    --accent-colorb: #c4b5fd;
+    --accent-colorc: #a78bfa;    
+    --action-color: #7c3aed;
+    --background-color: #f8fafc;
+    --background-color: #eef2f7;
+    --cards-color: #fff;
+    --cards-color: #f8fafc;
+    --hover-color: #f5f3ff;
+    --primary-text-color: #1f2937;
+    --secondary-text-color: #6b7280;
+    --income-bg-color: #f0fdf4;
+    --income-border-color: #10b981;
+    --income-font-color: #047857;
+    --income-checked-fill: #059669;
+    --expense-bg-color: #fff1f2;
+    --expense-border-color: #f43f5e;
+    --expense-font-color: #be123c;
+    --expense-checked-fill: #e11d48;
+}
+
+/* LIGHT THEME */
+html.light-color-scheme {
+    --accent-colora: #ddd6fe;
+    --accent-colorb: #c4b5fd;
+    --accent-colorc: #a78bfa;    
+    --action-color: #7c3aed;
+    --background-color: #f8fafc;
+    --background-color: #eef2f7;
+    --cards-color: #fff;
+    --cards-color: #f8fafc;
+    --hover-color: #f5f3ff;
+    --primary-text-color: #1f2937;
+    --secondary-text-color: #6b7280;
+    --income-bg-color: #f0fdf4;
+    --income-border-color: #10b981;
+    --income-font-color: #047857;
+    --income-checked-fill: #059669;
+    --expense-bg-color: #fff1f2;
+    --expense-border-color: #f43f5e;
+    --expense-font-color: #be123c;
+    --expense-checked-fill: #e11d48;
+    color-scheme: light;
+}
+
+/* GENERIC STYLES */
+a:any-link {
+    color: #000;
+    text-decoration: none;
+}
+
+.show {
+    display: block;
+}
+.hide {
+    display: none;
+}
+.primary-text {
+    color: var(--primary-text-color);
+}
+
+.secondary-text {
+    color: var(--secondary-text-color);
+}
+
+/* THE HEADER */
+.header {
+    background-color: var(--cards-color);
+    height: 3rem;
+    padding: 0 1rem;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: calc(100% - 14rem);
+    z-index: 1;
+}
+
+/* THE NAVIGATION BAR */
+.navbar {
+    align-content: center;
+    display: grid;
+    height: 100%;
+    justify-content: space-evenly;
+    grid-template-columns: 1fr 3rem 5rem;
+    width: 100%;    
+}
+
+.navbar h2 {
+    grid-column: 1/2;
+    align-self: center;
+    justify-self: start;
+}
+
+.navbar .alerts,
+.navbar .sun,
+.navbar .moon {
+    grid-column: 2/3;
+    place-self: center;
+}
+
+/* THE THEME TOGGLE */
+.navbar .dark-light {
+    align-content: center;
+    background-color: var(--background-color);
+    border: var(--accent-colorb) 1px solid;
+    border-radius: 15px;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    grid-column: 3/4;
+    height: 2rem;
+    justify-content: space-around;
+    position: relative;
+    place-self: center;
+    transition: all ease 0.4s;
+    width: 3.5rem;
+}
+
+.dark-light .dark-mode,
+.dark-light .light-mode {
+    align-self: center;
+    display: flex;
+}
+
+.dark-light .light-mode .sun[stroke],
+.dark-light .dark-mode .moon[stroke] {
+    color: var(--primary-text-color);
+}
+
+.dark-light .slider {
+    background-color: var(--accent-colorc);
+    border-radius: 50%;
+    cursor: pointer;
+    height: 22px;
+    left: 2.5px;
+    position: absolute;
+    transition: all ease 0.4s;
+    top: 4px;
+    width: 22px;
+}
+
+.dark-light.active .slider {
+    transform: translateX(26px);
+}
+

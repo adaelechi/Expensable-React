@@ -1,0 +1,62 @@
+.primary-text {
+    color: var(--primary-text-color);
+}
+
+.secondary-text {
+    color: var(--secondary-text-color);
+}
+
+/* THE SIDEBAR LIST & ITEMS */
+.sidebar_list {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    list-style-type: none;
+    padding: 1rem;
+}
+
+.sidebar_listitem {
+    border-radius: 10px;
+}
+
+.sidebar_listitem:first-child {
+    background-color: var(--action-color);
+    color: #fff;
+}
+
+.sidebar_listitem:first-child:hover {
+    background-color: var(--action-color);
+}
+
+.sidebar_listitem:first-child span {
+    color: #fff;
+}
+
+.sidebar_listitem:hover {
+    background-color: var(--hover-color);
+}
+
+.sidebar_listitem a:any-link {
+    align-content: center;
+    border-radius: 10px;
+    color: #000;
+    column-gap: 3px;
+    display: grid;
+    grid-template-columns: 2.2rem 1fr;
+    height: 2.2rem;
+    margin: 0.5rem 0;
+    padding: 0 0.5rem;
+    text-decoration: none;
+}
+
+.sidebar_listitem img {
+    align-self: center;
+    justify-self: center;
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+.sidebar_listitem span {
+    align-self: center;
+    grid-column: 2/3;
+    grid-row: 1/2;
+}

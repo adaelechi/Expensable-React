@@ -1,0 +1,134 @@
+
+:root {
+    --accent-colora: #ddd6fe;
+    --accent-colorb: #c4b5fd;
+    --accent-colorc: #a78bfa;    
+    --action-color: #7c3aed;
+    --background-color: #f8fafc;
+    --background-color: #eef2f7;
+    --cards-color: #fff;
+    --cards-color: #f8fafc;
+    --hover-color: #f5f3ff;
+    --primary-text-color: #1f2937;
+    --secondary-text-color: #6b7280;
+    --income-bg-color: #f0fdf4;
+    --income-border-color: #10b981;
+    --income-font-color: #047857;
+    --income-checked-fill: #059669;
+    --expense-bg-color: #fff1f2;
+    --expense-border-color: #f43f5e;
+    --expense-font-color: #be123c;
+    --expense-checked-fill: #e11d48;
+}
+
+/* LIGHT THEME */
+html.light-color-scheme {
+    --accent-colora: #ddd6fe;
+    --accent-colorb: #c4b5fd;
+    --accent-colorc: #a78bfa;    
+    --action-color: #7c3aed;
+    --background-color: #f8fafc;
+    --background-color: #eef2f7;
+    --cards-color: #fff;
+    --cards-color: #f8fafc;
+    --hover-color: #f5f3ff;
+    --primary-text-color: #1f2937;
+    --secondary-text-color: #6b7280;
+    --income-bg-color: #f0fdf4;
+    --income-border-color: #10b981;
+    --income-font-color: #047857;
+    --income-checked-fill: #059669;
+    --expense-bg-color: #fff1f2;
+    --expense-border-color: #f43f5e;
+    --expense-font-color: #be123c;
+    --expense-checked-fill: #e11d48;
+    color-scheme: light;
+}
+
+/* GENERIC STYLES */
+a:any-link {
+    color: #000;
+    text-decoration: none;
+}
+
+.show {
+    display: block;
+}
+.hide {
+    display: none;
+}
+.primary-text {
+    color: var(--primary-text-color);
+}
+
+.secondary-text {
+    color: var(--secondary-text-color);
+}
+
+.sum-box {
+    background-color: var(--cards-color);
+    box-shadow: 1px 2px 3px #383838;
+    border-radius: 15px;
+    width: 21rem;
+    height: 8rem;
+    padding: 1.1rem 1.5rem;
+    place-self: center;
+}
+
+.sum-box_head {
+    justify-content: space-between;
+    display: flex;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.sum-box_head_svg {
+    background-color: var(--background-color);
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 2rem;
+    place-content: center;
+    width: 2rem;
+}
+
+.sum-box_value {
+    display: flex;
+    font-size: 2rem;
+    font-weight: 600;
+    height: 2rem;
+    margin: 4px 0;
+}
+
+.sum-box_value span {
+    align-self: center;
+}
+
+.sum-box_stats {
+    align-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+.sum-box_stats img {
+    color: var(--secondary-text-color);
+    margin-right: 5px;
+}
+
+.sum-box_progressbar {
+    background-color: var(--background-color);
+    border-radius: 20px;
+    height: 0.7rem;
+    position: relative;
+    width: 100%;
+}
+
+.sum-box_progressbar span {
+    background-color: var(--action-color);
+    border-radius: 20px;
+    content: '';
+    display: block;
+    height: 100%;
+    width: 75%;
+}

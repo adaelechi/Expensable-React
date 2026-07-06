@@ -1,0 +1,16 @@
+.sidebar {
+    background-color: var(--cards-color);
+    /* background-color: #e2e8f0; */
+    border-right: var(--secondary-text-color) 1px solid;
+    display: grid;
+    grid-area: sidebar;
+    grid-column: 1/2;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3rem 1fr 8rem;
+    height: 100vh;
+    perspective: 500px;
+    position: sticky;
+    left: 0;
+    top: 0;
+    width: 14rem;
+}

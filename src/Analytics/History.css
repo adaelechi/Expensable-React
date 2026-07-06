@@ -1,0 +1,33 @@
+
+.primary-text {
+    color: var(--primary-text-color);
+}
+.secondary-text {
+    color: var(--secondary-text-color);
+}
+
+.history-graph {
+    align-self: center;
+    background-color: var(--cards-color);
+    border-radius: 15px;
+    box-shadow: 1px 2px 3px #383838;
+    grid-area: history;
+    grid-column: 1/4;
+    grid-row: 2/3;
+    height: 30rem;
+    justify-self: self-start;
+    /* place-self: center; */
+    width: 40rem;
+}
+
+.history_head {
+    align-content: center;
+    flex-wrap: wrap;
+    font-size: 1.1rem;
+    height: 2rem;
+    padding: 1.5rem;
+}
+
+.history_head h3 {
+    font-size: 1.1rem;
+}

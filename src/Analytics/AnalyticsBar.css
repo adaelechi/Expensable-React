@@ -1,0 +1,17 @@
+
+
+
+.mainbar-a {
+    display: grid;
+    column-gap: 1.5rem;
+    grid-template-areas: 
+        "summary summary summary"
+        "history history category";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 9rem 1fr;
+    height: 100vh;
+    overflow: hidden;
+    padding: 4rem 2rem 2rem;
+    row-gap: 1.5rem;
+    width: calc(100vw - 14rem);
+}
