@@ -1,10 +1,10 @@
 
-import './History.css';
+import './Overview.css';
 
-function History() {
+function Overview() {
     return (
-        <div className="history-graph">
-            <div className="history_head">
+        <div className="overview-graph">
+            <div className="overview_head">
                 <h3 className="primary-text">Monthly Income vs. Expenses</h3>
                 <span className="secondary-text sub-text">Comparison over the last 6 months</span>
             </div>
@@ -12,4 +12,4 @@ function History() {
     );
 }
 
-export default History;
+export default Overview;

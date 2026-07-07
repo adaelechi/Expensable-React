@@ -1,0 +1,301 @@
+
+/* ADD TRANSACTION POP-UP */
+.add-transaction {
+    height: 100%;
+    left: 0;
+    position: relative;
+    top: 0;
+    transition: all ease 0.4s;
+    width: 100%;
+    z-index: 10;
+}
+
+.add-overlay {
+    background-color: #000;
+    height: 100%;
+    left: 0;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.svg[stroke] {
+    color: var(--primary-text-color);
+}
+
+.trans-layout {
+    background-color: var(--cards-color);
+    border: 1px solid #000;
+    height: 100%;
+    justify-items: center;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 25rem;
+    z-index: 10;
+}
+
+.trans_head {
+    align-content: center;
+    background-color: var(--cards-color);
+    display: flex;
+    flex-wrap: wrap;
+    height: 3rem;
+    justify-content: space-between;
+    padding: 0 2rem;
+    width: 100%;
+}
+
+.trans_head svg {
+    cursor: pointer;
+    place-self: center;
+}
+
+.trans-layout label {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.trans-layout input,
+.trans-layout select,
+.trans-layout textarea {
+    background-color: var(--background-color);
+    border: var(--background-color) 1px solid;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    height: 2rem;
+    padding: 0 8px;
+    width: 20rem;
+}
+
+.trans-layout input:focus,
+.trans-layout select:focus,
+.trans-layout textarea:focus {
+    border: 1px solid var(--secondary-text-color);
+}
+
+
+.trans-layout input:focus-visible,
+.trans-layout select:focus-visible,
+.trans-layout textarea:focus-visible {
+    outline: none;
+}
+
+.sub-layout {
+    margin: 1.1rem 0;
+}
+
+.trans_amount {
+    justify-self: center;
+    margin-bottom: 0.5rem;
+}
+
+.trans_amount .amount-input {
+    height: 2rem;
+    position: relative;
+    width: 20rem;
+}
+
+.trans_amount input {
+    padding-left: 2.5rem;
+}
+
+.trans_amount span.amount-sign {
+    /* background-color: #000; */
+    color: var(--secondary-text-color);
+    display: block;
+    font-size: 1.5rem;
+    height: 28px;
+    left: 0.8rem;
+    position: absolute;
+    top: -2px;
+}
+
+.trans_amount input[placeholder] {
+    color: var(--secondary-text-color);
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.trans_type {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: space-between;
+    width: 20rem;
+}
+
+.trans_type .type_income,
+.trans_type .type_expense {
+    border: none;
+    border-radius: 8px;
+    color: var(--primary-text-color);
+    cursor: pointer;
+    font-family: inherit;
+    height: 1.5rem;
+    width: 9.5rem;
+}
+
+.trans_type label {
+    display: none;
+}
+
+#income {
+    appearance: none;
+    background-color: var(--income-bg-color);
+    border: 1px solid var(--income-border-color);
+    border-radius: 8px;
+    color: var(--income-font-color);
+    cursor: pointer;
+    font-family: inherit;
+    height: 1.5rem;
+    position: relative;
+    width: 9.5rem;
+}
+
+#income:checked {
+    background-color: var(--income-checked-fill);
+    color: #fff;
+}
+
+#income::after {
+    content: 'INCOME';
+    font-family: inherit;
+    font-size: 0.8rem;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    position: absolute;
+}
+
+#expense {
+    appearance: none;
+    background-color: var(--expense-bg-color);
+    border: 1px solid var(--expense-border-color);
+    border-radius: 8px;
+    color: var(--expense-font-color);
+    cursor: pointer;
+    font-family: inherit;
+    height: 1.5rem;
+    position: relative;
+    width: 9.5rem;
+}
+
+#expense:checked {
+    background-color: var(--expense-checked-fill);
+    color: #fff;
+}
+
+#expense::after {
+    content: 'EXPENSE';
+    font-family: inherit;
+    font-size: 0.8rem;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
+    position: absolute;
+}
+
+#trans-catgry {
+    appearance: none;
+
+}
+
+.trans_notes textarea {
+    height: 2rem;
+    overflow: hidden;
+    padding: 0.5rem;
+    resize: none;
+}
+
+.trans_notes textarea::-webkit-scrollbar {
+    display: none;
+}
+
+.trans_receipt.sub-layout {
+    margin-top: 0rem;
+    width: 20rem;
+}
+
+.trans_receipt .receipt-input {
+    align-content: center;
+    background-color: var(--background-color);
+    border: 1px dashed var(--primary-text-color);
+    border-radius: 10px;
+    /* display: flex; */
+    height: 4rem;
+    justify-content: center;
+    position: relative;
+    width: 20rem;
+}
+
+.receipt-input input {
+    cursor: pointer;
+    height: 100%;
+    opacity: 0;
+    position: relative;
+    width: 100%;
+    z-index: 4;
+}
+
+.trans_receipt .receipt-input svg {
+    justify-self: center;
+    left: 50%;
+    position: absolute;
+    top: 1.2rem;
+    translate: -50% -50%;
+}
+
+.trans_receipt .receipt-input span {
+    top: 2.5rem;
+    justify-content: center;
+    left: 50%;
+    position: absolute;;
+    translate: -50% -50%;
+}
+
+.trans_foot {
+    align-content: center;
+    background-color: var(--cards-color);
+    bottom: 0;
+    display: flex;
+    flex-wrap: wrap;
+    height: 4rem;
+    justify-content: center;
+    position: absolute;
+    width: 100%;
+}
+
+.trans_foot button {
+    align-content: center;
+    background-color: var(--action-color);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    font-family: inherit;
+    font-size: 1rem;
+    height: 2rem;
+    justify-content: center;
+    place-items: center;
+    width: 15rem;
+}
+
+.trans_foot button svg {
+    margin-right: 8px;
+}
+
+.trans_foot button span {
+    color: #fff;
+}
+
+.trans_foot button:active {
+    transition: all ease 0s;
+    transform: scale(0.95);
+}

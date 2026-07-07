@@ -1,18 +1,17 @@
 
 import Header from '../Header';
 import Summary from './Summary';
-import History from './History';
+import Overview from './Overview';
 // import Category from '';
 import './AnalyticsBar.css';
 
-
-function AnalyticsBar() {
+function AnalyticsBar({ isDark, toggleTheme }) {
     return (
         <div className='analytics'>
-            <Header title="Spending Analytics" />
+            <Header title="Spending Analytics" isDark={isDark} toggleTheme={toggleTheme} />
             <div className="mainbar-a">
                 <Summary />
-                <History />
+                <Overview />
                 {/* <Category /> */}
             </div>
         </div>

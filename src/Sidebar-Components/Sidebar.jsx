@@ -3,12 +3,12 @@ import SidebarList from './SidebarList'
 import SidebarFooter from './SidebarFooter'
 import './Sidebar.css'
 
-function Sidebar() {
+function Sidebar( {onAddtransClick} ) {
     return (
         <div className='sidebar'>
             <SidebarHeader />
             <SidebarList />
-            <SidebarFooter />
+            <SidebarFooter onAddtransClick={onAddtransClick} />
         </div>
     );
 }

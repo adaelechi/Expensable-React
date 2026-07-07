@@ -142,6 +142,9 @@ a:any-link {
 }
 
 .dark-light.active .slider {
-    transform: translateX(26px);
+    transform: translateX(0px);
 }
 
+.dark-light .slider {
+    transform: translateX(26px);
+}

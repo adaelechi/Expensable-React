@@ -33,7 +33,7 @@ html.light-color-scheme {
     --accent-colorb: #c4b5fd;
     --accent-colorc: #a78bfa;    
     --action-color: #7c3aed;
-    --background-color: #f8fafc;
+    --background-color: #e1eaf3;
     --cards-color: #fff;
     --hover-color: #f5f3ff;
     --primary-text-color: #1f2937;
@@ -73,7 +73,7 @@ html.dark-color-scheme {
 
 /* GENERIC STYLES */
 a:any-link {
-    color: #000;
+    color: var(--primary-text-color);
     text-decoration: none;
 }
 

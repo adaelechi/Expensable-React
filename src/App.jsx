@@ -1,45 +1,41 @@
+import { useEffect, useState } from 'react';
+import { Route, Routes } from 'react-router-dom';
 import Sidebar from './Sidebar-Components/Sidebar';
 import DashBar from './Dashboard/DashBar';
 import AnalyticsBar from './Analytics/AnalyticsBar';
-import { Route, Routes } from 'react-router-dom'
 // import Addtransaction from './Addtransaction'
-import './App.css'
-
+import './App.css';
+import AddTransaction from './AddTransaction.jsx';
 
 function App() {
-  // const html = document.querySelector('html');
-  // const themeSwitch = document.querySelector('.dark-light');
-  // const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
- 
-  // if (prefersLight) {
-  //   themeSwitch.classList.remove('active');
-  // } else {
-  //   themeSwitch.classList.add('active');
-  // }
+  const [isDark, setIsDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
+  const [showAddtrans, setShowAddtrans] = useState(false);
 
-  // themeSwitch.addEventListener('click', ()=> {
-  //   themeSwitch.classList.toggle('active');
-  //   if (themeSwitch.classList.contains('active')) {
-  //     html.classList.add('dark-color-scheme');
-  //     html.classList.remove('light-color-scheme');
-  //   } else {
-  //     html.classList.add('light-color-scheme');
-  //     html.classList.remove('dark-color-scheme');
-  //   }
-  // })
+  useEffect(() => {
+    const html = document.documentElement;
+    if (isDark) {
+      html.classList.add('dark-color-scheme');
+      html.classList.remove('light-color-scheme');
+    } else {
+      html.classList.add('light-color-scheme');
+      html.classList.remove('dark-color-scheme');
+    }
+  }, [isDark]);
+
+  const toggleTheme = () => setIsDark((prev) => !prev);
 
   return (
     <>
       <div className='body'>
-        <Sidebar />
+        <Sidebar onAddtransClick={()=> setShowAddtrans(true)} />
         <div className='main'>
           <Routes>
-            <Route path='/' element={ <DashBar /> } />
-            <Route path='/analytics' element={ <AnalyticsBar /> } />
-            
+            <Route path='/' element={<DashBar isDark={isDark} toggleTheme={toggleTheme} />} />
+            <Route path='/analytics' element={<AnalyticsBar isDark={isDark} toggleTheme={toggleTheme} />} />
           </Routes>
         </div>
-        {/* <Addtransaction /> */}
+        {showAddtrans && <AddTransaction isOpen={()=> setShowAddtrans(true)} onClose={()=> setShowAddtrans(false)} />}
+        {/* <AddTransaction isOpen={()=> setShowAddtrans(true)} onClose={()=> setShowAddtrans(false)} /> */}
       </div>
     </>
   );
