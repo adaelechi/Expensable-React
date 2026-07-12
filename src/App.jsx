@@ -10,6 +10,8 @@ import AddTransaction from './AddTransaction.jsx';
 function App() {
   const [isDark, setIsDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
   const [showAddtrans, setShowAddtrans] = useState(false);
+  const [setIsActive, setShowActive] = useState(false);
+  // const [fileName, setFileName] = useState('File');
 
   useEffect(() => {
     const html = document.documentElement;
@@ -24,10 +26,11 @@ function App() {
 
   const toggleTheme = () => setIsDark((prev) => !prev);
 
+
   return (
     <>
       <div className='body'>
-        <Sidebar onAddtransClick={()=> setShowAddtrans(true)} />
+        <Sidebar onAddtransClick={()=> setShowAddtrans(true)} isActive={()=> setIsActive(true)} onSideLinkClick={()=> setShowActive(true)} />
         <div className='main'>
           <Routes>
             <Route path='/' element={<DashBar isDark={isDark} toggleTheme={toggleTheme} />} />
@@ -35,7 +38,6 @@ function App() {
           </Routes>
         </div>
         {showAddtrans && <AddTransaction isOpen={()=> setShowAddtrans(true)} onClose={()=> setShowAddtrans(false)} />}
-        {/* <AddTransaction isOpen={()=> setShowAddtrans(true)} onClose={()=> setShowAddtrans(false)} /> */}
       </div>
     </>
   );

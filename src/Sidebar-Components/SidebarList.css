@@ -16,20 +16,9 @@
 
 .sidebar_listitem {
     border-radius: 10px;
+    background-color: var(--cards-color);
 }
 
-.sidebar_listitem:first-child {
-    background-color: var(--action-color);
-    color: #fff;
-}
-
-.sidebar_listitem:first-child:hover {
-    background-color: var(--action-color);
-}
-
-.sidebar_listitem:first-child span {
-    color: #fff;
-}
 
 .sidebar_listitem:hover {
     background-color: var(--hover-color);
@@ -63,4 +52,35 @@
     align-self: center;
     grid-column: 2/3;
     grid-row: 1/2;
+}
+
+.active-link {
+    background-color: var(--action-color);
+    color: #fff;
+}
+
+.active-link:hover {
+    background-color: var(--action-color);
+}
+
+.active-link span {
+    color: #fff;
+}
+
+.active-link a:any-link {
+    color: #fff;
+}
+
+.active-link .svg[stroke], .active-link .svg {
+    color: #fff;
+}
+
+.inactive-link {
+    background-color: var(--cards-color);
+}
+
+
+
+.sidebar_listitem:first-child.active-link .svg[fill] {
+    color: #fff;
 }
