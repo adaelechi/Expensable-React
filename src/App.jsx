@@ -1,11 +1,13 @@
+import './App.css';
 import { useEffect, useState } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Sidebar from './Sidebar-Components/Sidebar';
 import DashBar from './Dashboard/DashBar';
 import AnalyticsBar from './Analytics/AnalyticsBar';
 // import Addtransaction from './Addtransaction'
-import './App.css';
+
 import AddTransaction from './AddTransaction.jsx';
+import CategoriesBar from './Categories/CategoriesBar.jsx';
 
 function App() {
   const [isDark, setIsDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -35,6 +37,7 @@ function App() {
           <Routes>
             <Route path='/' element={<DashBar isDark={isDark} toggleTheme={toggleTheme} />} />
             <Route path='/analytics' element={<AnalyticsBar isDark={isDark} toggleTheme={toggleTheme} />} />
+            <Route path='/categories' element={<CategoriesBar isDark={isDark} toggleTheme={toggleTheme} />} />
           </Routes>
         </div>
         {showAddtrans && <AddTransaction isOpen={()=> setShowAddtrans(true)} onClose={()=> setShowAddtrans(false)} />}

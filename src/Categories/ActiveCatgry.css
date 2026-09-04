@@ -1,0 +1,134 @@
+
+
+.content_catgry {
+    border-top: var(--secondary-text-color) solid 1px;
+}
+
+.maincnt_category h3 {
+    height: 3rem;
+    padding: 1rem;
+}
+
+/* CATEGORY GRID */
+.content-catgry-grid {
+    column-gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    row-gap: 1rem;
+}
+
+/* GRID ITEMS */
+.grid-item {
+    background-color: var(--cards-color);
+    box-shadow: 1px 2px 3px #383838;
+    border-radius: 15px;
+    width: 20rem;
+    height: 8rem;
+    padding: 0.8rem 1.5rem;
+    place-self: center;
+}
+
+.grid-item.item {
+    display: grid;
+    grid-template-rows: 2.5rem 1fr;
+    row-gap: 8px;
+}
+
+/* ITEM HEADER */
+.item .item-head {
+    display: flex;
+    flex-wrap: wrap;
+    grid-row: 1/2;
+}
+
+/* ITEM SVG CONTAINER */
+.item-head .svg-cont {
+    align-self: center;
+    background-color: var(--accent-colorc);
+    border-radius: 5px;
+    display: inline-block;
+    height: 2.3rem;
+    margin-right: 1rem;
+    width: 2.3rem;
+}
+
+/* ITEM HEADING TEXT */
+.item-head .heading {
+    align-self: center;
+    display: inline-block;
+}
+
+.heading span.primary-text {
+    display: block;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+.heading span.secondary-text {
+    display: block;
+    font-size: 12px;
+    text-align: left;
+}
+
+/* ITEM TRANSACTION */
+.item .item-trans {
+    grid-row: 2/3;
+}
+
+/* ITEM TRANSACTION DETAILS */
+.item-trans .item-trans-details {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5px 0 0;
+}
+
+/* ITEM PROGRESS BAR */
+.item-trans .progress-bar {
+    background-color: var(--background-color);
+    border-radius: 20px;
+    height: 0.5rem;
+    margin: 5px 0;
+    position: relative;
+    width: 100%;
+}
+
+.item-trans .progress-bar span {
+    background-color: var(--action-color);
+    border-radius: 20px;
+    content: '';
+    display: block;
+    height: 100%;
+    width: 75%;
+}
+
+/* ITEM TRANSACTIONS NUMBER */
+/* .item-trans .item-trans-number {
+    
+} */
+
+/* ADD CATEGORY GRID ITEM */
+.grid-item.add-catgry {
+    background-color: transparent;
+    border: var(--secondary-text-color) 2px dashed;
+    box-shadow: none;
+    cursor: pointer;
+    /* place-content: center; */
+}
+
+.grid-item.add-catgry svg {
+    display: block;
+    font-size: 0.5rem;
+    justify-self: center;
+}
+
+.grid-item.add-catgry span.primary-text {
+    display: block;
+    margin: 0.5rem 0 0.3rem;
+    text-align: center;
+}
+
+.grid-item.add-catgry span.secondary-text {
+    display: block;
+    text-align: center;
+}

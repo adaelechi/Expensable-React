@@ -1,0 +1,28 @@
+
+
+.content {
+    align-content: center;
+    border-bottom: 1px solid var(--secondary-text-color);
+    display: flex;
+    flex-wrap: wrap;
+    height: 2.5rem;
+}
+
+.content-head {
+    align-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    height: 2rem;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.content-head .head-item {
+    cursor: pointer;
+    font-size: 1.1rem;
+    margin-right: 1.5rem;
+}
+
+.border-bottom {
+    border-bottom: var(--action-color) 3px solid;
+}

@@ -1,0 +1,16 @@
+
+
+/* THE MAINBAR */
+.main-c {
+    height: 100vh;
+    width: calc(100vw - 14rem);
+}
+
+.mainbar-c {
+    display: grid;
+    column-gap: 1.5rem;
+    grid-template-rows: 9rem 2.5rem 1fr;
+    height: 100vh;
+    padding: 4rem 2rem 2rem;
+    row-gap: 1rem;
+}

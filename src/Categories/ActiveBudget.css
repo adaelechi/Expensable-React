@@ -1,0 +1,51 @@
+
+
+.content-budget {
+    border-top: var(--secondary-text-color) solid 1px;
+}
+
+.content-budget h3 {
+    height: 3rem;
+    padding: 1rem;
+}
+
+/* BUDGET GRID */
+.content-budget-grid {
+    column-gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+    row-gap: 1rem;
+}
+
+/* BUDGET ITEM STATUS */
+.content-budget-grid .item-trans-status {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ADD BUDGET GRID ITEM */
+.grid-item.add-budget {
+    background-color: transparent;
+    border: var(--secondary-text-color) 2px dashed;
+    box-shadow: none;
+    cursor: pointer;
+    /* place-content: center; */
+}
+
+.grid-item.add-budget svg {
+    display: block;
+    font-size: 0.5rem;
+    justify-self: center;
+}
+
+.grid-item.add-budget span.primary-text {
+    display: block;
+    margin: 0.5rem 0 0.3rem;
+    text-align: center;
+}
+
+.grid-item.add-budget span.secondary-text {
+    display: block;
+    text-align: center;
+}

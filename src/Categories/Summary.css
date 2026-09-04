@@ -1,0 +1,21 @@
+
+.summary {
+    display: grid;
+    column-gap: 1.5rem;
+    grid-row: 1/2;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 1rem;
+}
+
+#total-catgry {
+    grid-column: 1/2;
+}
+
+#active-budget {
+    grid-column: 2/3;
+}
+
+#rem-balance {
+    grid-column: 3/4;
+}
+
